@@ -1,0 +1,3 @@
+# Strategy
+
+The poem is built around one concrete moment — a message typed at 2:47 a.m. and deleted before morning — rather than a general statement about regret. Each stanza carries one image that does the feeling's work: the blinking cursor that erases the words, the phone set face-down as if darkness could contain them, the draft left open like a field where courage went to sleep. The final stanza turns the excuse ("silence is a kindness") back on itself, so the poem ends on the message still rising, unread, night after night. Twelve lines, free verse, no decoration the feeling doesn't need.
